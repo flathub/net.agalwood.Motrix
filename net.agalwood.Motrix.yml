@@ -292,8 +292,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/agalwood/Motrix.git
-        tag: v2.5.2
-        commit: c9c0e6f3b32e4347d138afe427916bf3edc7280d
+        tag: v2.6.1
+        commit: e3af54136a61c5ca9e7b88a615f7619e96c70c35
         x-checker-data:
           type: git
           tag-pattern: '^v([0-9]+\.[0-9]+\.[0-9]+)$'
